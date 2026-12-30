@@ -1,7 +1,7 @@
 /* V4: optional account-scoped local storage and optimistic cloud snapshots. */
 (()=>{
 'use strict';
-const config={apiKey:'AIzaSyAf7Ccm2WAn194qufvKPuXxexv4by9LNJs',authDomain:'exam-study-e051a.firebaseapp.com',projectId:'exam-study-e051a',storageBucket:'exam-study-e051a.firebasestorage.app',messagingSenderId:'102112991016',appId:'1:102112991016:web:cb5380fcc6808bc1a6621d'};
+const config={apiKey:'AIzaSyAf7Ccm2WAn194qufvKPuXxexv4by9lNJs',authDomain:'exam-study-e051a.firebaseapp.com',projectId:'exam-study-e051a',storageBucket:'exam-study-e051a.firebasestorage.app',messagingSenderId:'102112991016',appId:'1:102112991016:web:cb5380fcc6808bc1a6621d'};
 let sdk,auth,db,user=null,base=null,dirty=false,busy=false,timer,ready=false,blocked=false,guest,localKey,epoch=0;
 const el=()=>document.getElementById('cloudStatus');
 const status=s=>{el().textContent=s;};
