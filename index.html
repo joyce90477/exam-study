@@ -24,7 +24,7 @@
 <button data-view="chinese"><span>文</span>國文素材</button>
 <button data-view="settings"><span>⚙</span>備份與設定</button>
 </nav>
-<div class="sidebar-bottom"><div class="online"><i id="onlineDot"></i><span id="onlineText">初始化中</span></div><p>資料留在此裝置<br>不需要 AI 或付費服務</p></div>
+<div class="sidebar-bottom"><div class="online"><i id="onlineDot"></i><span id="onlineText">初始化中</span></div><p>訪客資料留在此裝置</p><div id="cloudStatus" aria-live="polite">雲端初始化中</div><div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px"><button id="cloudLogin" class="secondary">Google 登入</button><button id="cloudSync" class="secondary" hidden>同步</button><button id="cloudLogout" class="secondary" hidden>登出</button></div></div>
 </aside>
 <div class="main-wrap">
 <header class="topbar"><button id="menuBtn" class="icon-btn mobile-only" aria-label="開啟選單">☰</button><div id="crumb">學習總覽</div><div class="top-right"><small id="saveStatus" aria-live="polite">載入中</small><button id="themeBtn" class="icon-btn" aria-label="切換深色模式" title="切換深色模式">☾</button></div></header>
@@ -34,5 +34,5 @@
 </div><div id="drawerOverlay" hidden></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="dialog"></dialog>
-<script src="./deck.js"></script><script src="./engine.js"></script><script src="./english.js"></script><script src="./english-vocab-data.js"></script><script src="./english-vocab.js"></script><script src="./english-vocab-ui.js"></script><script src="./english-ui.js"></script><script src="./app.js"></script>
+<script src="./deck.js"></script><script src="./engine.js"></script><script src="./english.js"></script><script src="./english-vocab-data.js"></script><script src="./english-vocab.js"></script><script src="./english-vocab-ui.js"></script><script src="./english-ui.js"></script><script src="./cloud.js"></script><script src="./app.js"></script>
 </body></html>
