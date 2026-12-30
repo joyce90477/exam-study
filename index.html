@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#eef3ee">
+<title>上岸計畫｜2027 社會行政</title>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<div id="app" class="shell">
+<aside class="sidebar">
+<div class="brand"><div class="brandmark">上</div><div><strong>上岸計畫</strong><small>2027 社會行政</small></div></div>
+<div class="nav-label">學習</div>
+<nav id="nav" aria-label="主選單">
+<button data-view="home" class="active"><span>⌂</span>學習總覽</button>
+<button data-view="study"><span>▣</span>記憶卡練習</button>
+<button data-view="quiz"><span>✓</span>測驗模式</button>
+<button data-view="english"><span>EN</span>英文進階診斷</button>
+<button data-view="weak"><span>↻</span>錯題與盲點</button>
+<button data-view="plan"><span>▦</span>讀書計畫</button>
+<button data-view="history"><span>▤</span>學習紀錄</button>
+<div class="nav-label">資料</div>
+<button data-view="bank"><span>▥</span>題庫管理</button>
+<button data-view="chinese"><span>文</span>國文素材</button>
+<button data-view="settings"><span>⚙</span>備份與設定</button>
+</nav>
+<div class="sidebar-bottom"><div class="online"><i id="onlineDot"></i><span id="onlineText">初始化中</span></div><p>資料留在此裝置<br>不需要 AI 或付費服務</p></div>
+</aside>
+<div class="main-wrap">
+<header class="topbar"><button id="menuBtn" class="icon-btn mobile-only" aria-label="開啟選單">☰</button><div id="crumb">學習總覽</div><div class="top-right"><small id="saveStatus" aria-live="polite">載入中</small><button id="themeBtn" class="icon-btn" aria-label="切換深色模式" title="切換深色模式">☾</button></div></header>
+<main id="main" tabindex="-1"><div class="loading">正在載入你的學習資料…</div></main>
+<footer class="foot">上岸計畫 · 你的進步，由每一次成功提取累積。</footer>
+</div>
+</div><div id="drawerOverlay" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<script src="./deck.js"></script><script src="./engine.js"></script><script src="./english.js"></script><script src="./english-vocab-data.js"></script><script src="./english-vocab.js"></script><script src="./english-vocab-ui.js"></script><script src="./english-ui.js"></script><script src="./app.js"></script>
+</body></html>
